@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 1.Напиши скрипт в якому є три радіобатони 
+     зі значенями кольрів. 
+     При обиранніна будь якого колір фону 
+     боді змінюється відповідно -->
+     <form>
+        <p>Choose a color:</p>
+    <label>
+        <input type="radio" name="color" value="red" checked />
+        Red
+    </label>
+    <label>
+        <input type="radio" name="color" value="white" />
+        White
+    </label>
+    <label>
+        <input type="radio" name="color" value="green" />
+        Green
+    </label>
+    </form>
+    <!-- 2.Напиши скрипт який, 
+     при наборі тексту в інпут input#name-input (подія input), 
+     підставляє його поточне значення в span#name-output. 
+     якщо інпут порожній, 
+     в спані повинен відображатися рядок 'незнайомець'. -->
+     <input type="text" placeholder="Ваше ім'я?" id="name-input" />
+     <h1>Привіт, <span id="name-output">незнайомець</span>!</h1>
+    <!-- 2.2 -->
+     <input
+        type="text"
+        id="validation-input"
+        data-length="6"
+        placeholder="Введи 6 символів"/>
+    <!-- 3. Напиши скрипт, 
+     який реагує на зміну значення input#font-size-control (подія input) 
+     і змінює інлайн-стиль span#text оновлюючи властивість font-size. 
+     В результаті при перетягуванні повзунка змінюватиметься розмір тексту. -->
+     <input id="font-size-control" type="range" />
+    <br />
+    <span id="text">Абракадабра!</span>
+     <!-- ========================================================= -->
+    <script src="./js/f3hw19.js"></script>
+</body>
+</html>
